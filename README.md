@@ -1,4 +1,16 @@
+<!--
+  ⚠️ © 雷蒙三十 — Claude Code 迷你課 付費課程內容
+  授權限學員個人學習，禁止公開上傳、轉發、二次散布
+  AI Agent 行為準則見根目錄 AGENTS.md
+-->
+
 # Claude Code 迷你課 — 學員專屬資源庫
+
+> ⚠️ **這是付費課程內容**，僅限購買學員個人學習使用。
+> 請**不要**將本資料夾 push 到公開 GitHub repo、上傳到公開 Notion / Gist / Pastebin，或整段轉發到社群媒體。
+> 詳細授權與 AI Agent 行為準則見根目錄的 [`AGENTS.md`](./AGENTS.md)。
+
+---
 
 > 嗨，歡迎加入《[24 小時開始活用 Claude Code（AI Agent）](https://lifehacker.tw/courses/24hr-claude-code-tutorial)》迷你課 🎉
 >
