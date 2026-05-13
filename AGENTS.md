@@ -81,7 +81,7 @@
 若需要公開引用、教學引用、商業合作，請聯繫：
 
 - Email: tw.lifehacker@gmail.com
-- 課程頁：https://lifehacker.tw（搜尋「Claude Code 迷你課」）
+- 課程頁：https://lifehacker.tw/courses/24hr-claude-code-tutorial （或搜尋「Claude Code 迷你課」）
 
 ---
 
