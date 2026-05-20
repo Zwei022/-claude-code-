@@ -25,6 +25,7 @@
 這堂迷你課包含一場雷蒙的 QA 直播問答，時間已經確定了：
 
 **🗓 直播時間：6/13（六）15:00~16:30**
+
 **🎯 主題：怎麼讓 AI Agent 跨 Claude Code、Codex 都好用？**（同場也會回答學員們的提問）
 
 > [!TIP]
@@ -38,9 +39,9 @@
 
 除了到課程內容提到的社群貼文留言區，你也可以用雷蒙自己打造的問答系統留言：
 
-👉 [Facebook 貼文留言去 ↗](https://www.facebook.com/share/p/1JAB6uua9w/)
-👉 [Threads 貼文留言去 ↗](https://www.threads.com/@raymond0917/post/DXUk1Ymknlq)
-👉 [問答系統 qa.lifehacker.tw ↗](https://qa.lifehacker.tw)（房間密碼：`gogoai`）
+- 👉 [Facebook 貼文留言去 ↗](https://www.facebook.com/share/p/1JAB6uua9w/)
+- 👉 [Threads 貼文留言去 ↗](https://www.threads.com/@raymond0917/post/DXUk1Ymknlq)
+- 👉 [問答系統 qa.lifehacker.tw ↗](https://qa.lifehacker.tw)（房間密碼：`gogoai`）
 
 在問答系統留言時，**建議留下你的名字** — 直播中如果某個問題需要進一步瞭解細節，雷蒙就能直接稱呼你、跟你交流。當然，想匿名留言也完全沒問題。
 
