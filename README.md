@@ -58,7 +58,7 @@
 | 資料夾                | 你會拿到什麼      | 怎麼用                                              |
 | :-------------------- | :---------------- | :-------------------------------------------------- |
 | [`docs/`](docs)       | **13 篇教學文**   | 按課綱順序讀（入門 → 基礎 → 應用）                  |
-| [`pro-kit/`](pro-kit) | **7+ 份武功秘笈** | 貼給你的 Claude Code，AI 會互動帶你裝好             |
+| [`pro-kit/`](pro-kit) | **8+ 份武功秘笈** | 貼給你的 Claude Code / Codex，AI 會互動帶你裝好     |
 | [`skills/`](skills)   | **3+ 個技能書**   | 複製到 `~/.claude/skills/` 後用 `/command` 隨叫隨到 |
 
 > 📌 **pro-kit vs skills 的差別**
@@ -129,6 +129,7 @@
 | 05   | [社群圖卡產生器 安裝引導](<pro-kit/05-social-cards.md>)                      | [3-2](<docs/3-2 建立 DESIGN.md 品牌說明書（社群圖卡 & 簡報自動生成）.md>)                    |
 | 06   | [引導式 Landing Page 生成 安裝引導](<pro-kit/06-landing-page.md>)            | [3-5](<docs/3-5 做一個自己的品牌 Landing Page.md>)                                           |
 | 07   | [跨裝置同步引導助手 by 雷小蒙](<pro-kit/07-cross-device-sync.md>)            | [2-4](<docs/2-4 AI 分身資料夾結構：雷小蒙拆解.md>)                                           |
+| 08   | [Claude Code × Codex 雙棲健檢助手 by 雷小蒙](<pro-kit/08-claude-codex-symbiosis.md>) | 直播 Q&A：怎麼讓 AI Agent 跨 Claude Code、Codex 都好用？                                     |
 
 ---
 

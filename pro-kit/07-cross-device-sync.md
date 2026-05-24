@@ -657,6 +657,9 @@ mkdir -p "$MOTHER/000_Agent/logs"
    \`\`\`
 3. 新 AI 進入專案就會自動讀到你的規則，skills / memory 邏輯上需要該 AI 支援同等機制才能復用
 
+> [!IMPORTANT]
+> 這一步只處理「規則檔」的可攜性，不等於完整雙棲。以 Codex 為例，除了 `AGENTS.md`，還要檢查 skills 掃描位置、MCP 設定格式、memory、slash commands、hooks、subagents / plugins。完整健檢請接著跑 [pro-kit 08 · Claude Code × Codex 雙棲健檢助手](<08-claude-codex-symbiosis.md>)。
+
 ## 情境 3：備份還原
 
 如果 07 跑出事，從備份還原：
